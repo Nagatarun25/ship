@@ -1,0 +1,176 @@
+ID,Work Item Type,Title 1,Title 2,Title 3,Tags
+,Feature,Project configuration,,,Shipping Task Management
+,User Story,,Local env,,Shipping Task Management
+,Task,,,Clone repo and restore packages,Shipping Task Management
+,Task,,,Set up local SQL Server database and connection string,Shipping Task Management
+,Task,,,Run migrations and seed data locally,Shipping Task Management
+,Task,,,Run client (Angular) and server (.NET) together,Shipping Task Management
+,Task,,,Mock GNet access for local sign-in,Shipping Task Management
+,Task,,,Write local setup steps in README,Shipping Task Management
+,User Story,,Dev env,,Shipping Task Management
+,Task,,,Create Dev database,Shipping Task Management
+,Task,,,Create Dev app service / IIS site,Shipping Task Management
+,Task,,,"Set Dev app settings (connection string, GNet, email)",Shipping Task Management
+,Task,,,Register app scopes in GNet for Dev,Shipping Task Management
+,Task,,,Deploy first build to Dev and smoke test,Shipping Task Management
+,User Story,,Repo and pipelines,,Shipping Task Management
+,Task,,,"Set branching rules (main, develop, feature branches)",Shipping Task Management
+,Task,,,Set pull request rules and reviewers,Shipping Task Management
+,Task,,,Create build pipeline (server + client),Shipping Task Management
+,Task,,,Create release pipeline to Dev,Shipping Task Management
+,Feature,Database and data model,,,Shipping Task Management
+,User Story,,Final ERD,,Shipping Task Management
+,Task,,,Update ERD to the flag-based model,Shipping Task Management
+,Task,,,Review ERD with the team,Shipping Task Management
+,Task,,,Sign off ERD,Shipping Task Management
+,User Story,,EF Core models and first migration,,Shipping Task Management
+,Task,,,"Update Tasks model with flag columns (IsRequired, DoneAt, DoneById)",Shipping Task Management
+,Task,,,"Add Statuses, TaskHolds, TaskAssignments models",Shipping Task Management
+,Task,,,"Remove WorkflowTransitions, WorkflowActions, StepStatuses",Shipping Task Management
+,Task,,,Set up tenant filter and soft delete filter,Shipping Task Management
+,Task,,,Create and run the migration,Shipping Task Management
+,User Story,,Seed data,,Shipping Task Management
+,Task,,,Seed sites (tenants),Shipping Task Management
+,Task,,,Seed the 8 statuses,Shipping Task Management
+,Task,,,Seed priorities and departments,Shipping Task Management
+,Task,,,Seed release types,Shipping Task Management
+,User Story,,Import Requesting Sites and Shipped-to addresses,,Shipping Task Management
+,Task,,,Clean up the Excel file,Shipping Task Management
+,Task,,,Write the import script,Shipping Task Management
+,Task,,,Run the import in Dev and check the data,Shipping Task Management
+,Feature,Security and site access,,,Shipping Task Management
+,User Story,,Sign in and site roles from GNet,,Shipping Task Management
+,Task,,,Read the user's GNet scopes,Shipping Task Management
+,Task,,,Map scopes to site roles,Shipping Task Management
+,Task,,,Cache roles,Shipping Task Management
+,Task,,,Block locked or no-access users,Shipping Task Management
+,User Story,,Site picker,,Shipping Task Management
+,Task,,,Add site picker to the toolbar,Shipping Task Management
+,Task,,,Send the site with every request,Shipping Task Management
+,Task,,,Filter all data by site,Shipping Task Management
+,Task,,,Test that one site can't see another's data,Shipping Task Management
+,User Story,,User management screen,,Shipping Task Management
+,Task,,,List users with their site roles,Shipping Task Management
+,Task,,,"Edit department, emails on/off, locked, comments",Shipping Task Management
+,Task,,,Restrict to Admin,Shipping Task Management
+,Feature,Requests and line items,,,Shipping Task Management
+,User Story,,Create a request with line items,,Shipping Task Management
+,Task,,,Build create request form,Shipping Task Management
+,Task,,,Add line item grid,Shipping Task Management
+,Task,,,Validate required fields (Creation hard stop),Shipping Task Management
+,Task,,,"Set Yes / No for Outbound, Quality, FSD, RMO",Shipping Task Management
+,Task,,,Generate request number per site,Shipping Task Management
+,Task,,,Log Created in history,Shipping Task Management
+,User Story,,Edit request details,,Shipping Task Management
+,Task,,,Build edit form,Shipping Task Management
+,Task,,,Lock fields once Closed or Cancelled,Shipping Task Management
+,Task,,,Log changes in history,Shipping Task Management
+,User Story,,Upload attachments,,Shipping Task Management
+,Task,,,Upload and download files,Shipping Task Management
+,Task,,,Mark release note as done on upload,Shipping Task Management
+,Task,,,Show attachments on the line item page,Shipping Task Management
+,Feature,Workflow,,,Shipping Task Management
+,User Story,,Clear flags,,Shipping Task Management
+,Task,,,Write LineItemRules.CanClear,Shipping Task Management
+,Task,,,Enforce PGI after Outbound and Form 1 after Quality,Shipping Task Management
+,Task,,,Add ClearFlag service method and endpoint,Shipping Task Management
+,Task,,,Switch a flag between Yes and No while open,Shipping Task Management
+,Task,,,Log each flag change to history,Shipping Task Management
+,Task,,,Test the dependency rules,Shipping Task Management
+,User Story,,Ready for pickup and Close,,Shipping Task Management
+,Task,,,Write LineItemRules.CanClose,Shipping Task Management
+,Task,,,Ready for pickup action,Shipping Task Management
+,Task,,,Close action listing what is still open,Shipping Task Management
+,Task,,,Enter waybill #,Shipping Task Management
+,Task,,,Test the Close hard stop,Shipping Task Management
+,User Story,,Hold and release,,Shipping Task Management
+,Task,,,Hold with reason (save previous status),Shipping Task Management
+,Task,,,Release hold back to previous status,Shipping Task Management
+,Task,,,Write TaskHolds rows,Shipping Task Management
+,Task,,,Block Ready for pickup and Close while on hold,Shipping Task Management
+,User Story,,Return to requester or Procurement,,Shipping Task Management
+,Task,,,Return to requester with reason,Shipping Task Management
+,Task,,,Requester resubmit back to the same shipper,Shipping Task Management
+,Task,,,"Return to Procurement reopens Outbound, FSD or RMO",Shipping Task Management
+,Task,,,Reopen PGI when Outbound is returned,Shipping Task Management
+,User Story,,Cancel and Reopen,,Shipping Task Management
+,Task,,,Cancel with reason (who can cancel when),Shipping Task Management
+,Task,,,Reopen a closed line item with reason,Shipping Task Management
+,Task,,,Test both,Shipping Task Management
+,User Story,,History log,,Shipping Task Management
+,Task,,,Write one history row per action,Shipping Task Management
+,Task,,,History tab on the line item page,Shipping Task Management
+,Feature,Assignment,,,Shipping Task Management
+,User Story,,Queue and Claim,,Shipping Task Management
+,Task,,,Queue of unassigned and Pending reassignment items,Shipping Task Management
+,Task,,,Claim action,Shipping Task Management
+,Task,,,Resume from previous status after Pending reassignment,Shipping Task Management
+,User Story,,Assign and Reassign,,Shipping Task Management
+,Task,,,Leader assigns a shipper,Shipping Task Management
+,Task,,,Leader reassigns with reason,Shipping Task Management
+,Task,,,Check the shipper has a Shipper role at the site,Shipping Task Management
+,User Story,,"Take over, Unassign, Pause",,Shipping Task Management
+,Task,,,Take over with reason,Shipping Task Management
+,Task,,,Unassign with reason,Shipping Task Management
+,Task,,,"Pause with reason, notes and progress",Shipping Task Management
+,Task,,,Write TaskAssignments rows,Shipping Task Management
+,Task,,,Notify the affected shipper,Shipping Task Management
+,Feature,Screens,,,Shipping Task Management
+,User Story,,Queue / list grid,,Shipping Task Management
+,Task,,,"Kendo grid with status, priority, site, age",Shipping Task Management
+,Task,,,Filters and search,Shipping Task Management
+,Task,,,Export to Excel,Shipping Task Management
+,User Story,,Line item page,,Shipping Task Management
+,Task,,,Header details,Shipping Task Management
+,Task,,,Flag dots with Done buttons and reasons when greyed out,Shipping Task Management
+,Task,,,Action buttons by role,Shipping Task Management
+,Task,,,Side panel for comments and attachments,Shipping Task Management
+,User Story,,My work view,,Shipping Task Management
+,Task,,,List my assigned items,Shipping Task Management
+,Task,,,Show what is blocking each item,Shipping Task Management
+,Feature,Notifications,,,Shipping Task Management
+,User Story,,In-app notifications,,Shipping Task Management
+,Task,,,Notification bell and list,Shipping Task Management
+,Task,,,Create notifications for key actions,Shipping Task Management
+,Task,,,Mark as read,Shipping Task Management
+,User Story,,Emails,,Shipping Task Management
+,Task,,,Email template,Shipping Task Management
+,Task,,,Send only to users with DoesReceiveEmails on,Shipping Task Management
+,Task,,,Test emails in Dev,Shipping Task Management
+,Feature,Admin,,,Shipping Task Management
+,User Story,,Manage lists,,Shipping Task Management
+,Task,,,Sites using the app,Shipping Task Management
+,Task,,,Requesting sites and shipped-to addresses,Shipping Task Management
+,Task,,,Priorities with target hours,Shipping Task Management
+,Task,,,Departments,Shipping Task Management
+,Feature,Reporting,,,Shipping Task Management
+,User Story,,Power BI SQL views,,Shipping Task Management
+,Task,,,Update rpt views to the flag columns,Shipping Task Management
+,Task,,,Add hold and assignment views,Shipping Task Management
+,Task,,,Test the views against sample data,Shipping Task Management
+,User Story,,Daily KPI job,,Shipping Task Management
+,Task,,,Write the daily KPI job,Shipping Task Management
+,Task,,,Schedule it,Shipping Task Management
+,Task,,,Check the numbers,Shipping Task Management
+,User Story,,Power BI report pages,,Shipping Task Management
+,Task,,,Overview page,Shipping Task Management
+,Task,,,Flags page,Shipping Task Management
+,Task,,,Aging page,Shipping Task Management
+,Task,,,Line item drill-through page,Shipping Task Management
+,Task,,,Publish and share,Shipping Task Management
+,Feature,Testing and go-live,,,Shipping Task Management
+,User Story,,UAT with Shipping and Procurement,,Shipping Task Management
+,Task,,,Write UAT scenarios from the state machine,Shipping Task Management
+,Task,,,Run UAT sessions,Shipping Task Management
+,Task,,,Fix UAT issues,Shipping Task Management
+,User Story,,Move open items from Excel,,Shipping Task Management
+,Task,,,Map Excel columns to the new tables,Shipping Task Management
+,Task,,,Import open items,Shipping Task Management
+,Task,,,Check counts with the team,Shipping Task Management
+,User Story,,Deploy to Prod,,Shipping Task Management
+,Task,,,Create Prod database and site,Shipping Task Management
+,Task,,,Set Prod settings and GNet scopes,Shipping Task Management
+,Task,,,Deploy and smoke test,Shipping Task Management
+,User Story,,User guide and training,,Shipping Task Management
+,Task,,,Write a short user guide,Shipping Task Management
+,Task,,,Run a training session,Shipping Task Management
