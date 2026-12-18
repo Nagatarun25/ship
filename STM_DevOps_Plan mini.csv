@@ -1,0 +1,66 @@
+ID,Work Item Type,Title 1,Title 2,Title 3,Title 4,Tags
+,Epic,Shipping Task Requests,,,,Shipping Task Management
+,Feature,,Project Configuration,,,Shipping Task Management
+,User Story,,,Local env,,Shipping Task Management
+,Task,,,,Set up local database and run the app,Shipping Task Management
+,Task,,,,Mock GNet sign-in for local testing,Shipping Task Management
+,User Story,,,Dev env,,Shipping Task Management
+,Task,,,,Create Dev database and site,Shipping Task Management
+,Task,,,,Deploy to Dev and smoke test,Shipping Task Management
+,User Story,,,Pipelines,,Shipping Task Management
+,Task,,,,Build and release pipeline to Dev,Shipping Task Management
+,Feature,,Database,,,Shipping Task Management
+,User Story,,,Models and migration,,Shipping Task Management
+,Task,,,,Run the FlagWorkflow migration,Shipping Task Management
+,Task,,,,"Seed sites, statuses, parties and lookups",Shipping Task Management
+,User Story,,,Import sites and addresses,,Shipping Task Management
+,Task,,,,Import Requesting Sites and Shipped-to addresses from Excel,Shipping Task Management
+,Feature,,Admin,,,Shipping Task Management
+,User Story,,,GNet roles and site access,,Shipping Task Management
+,Task,,,,Map GNet scopes to site roles,Shipping Task Management
+,Task,,,,Site picker and filter data by site,Shipping Task Management
+,User Story,,,User management,,Shipping Task Management
+,Task,,,,User management screen (Admin only),Shipping Task Management
+,User Story,,,Admin lists,,Shipping Task Management
+,Task,,,,"Manage sites, addresses, priorities, departments",Shipping Task Management
+,Feature,,Workflow,,,Shipping Task Management
+,User Story,,,Create request,,Shipping Task Management
+,Task,,,,Required-field checks (Creation hard stop),Shipping Task Management
+,Task,,,,Flags required Yes / No at creation,Shipping Task Management
+,User Story,,,Flags,,Shipping Task Management
+,Task,,,,Done / Undo with PGI after Outbound and Form 1 after Quality,Shipping Task Management
+,Task,,,,Release note upload clears its flag,Shipping Task Management
+,User Story,,,"Ready, Close, Cancel, Reopen",,Shipping Task Management
+,Task,,,,Ready for pickup and Close with blockers,Shipping Task Management
+,Task,,,,Cancel and Reopen with reason,Shipping Task Management
+,User Story,,,Hold and returns,,Shipping Task Management
+,Task,,,,Hold and release,Shipping Task Management
+,Task,,,,Return to requester / Procurement and resubmit,Shipping Task Management
+,User Story,,,Assignment,,Shipping Task Management
+,Task,,,,"Claim, Assign, Reassign, Take over",Shipping Task Management
+,Task,,,,Unassign and Pause to Pending reassignment,Shipping Task Management
+,User Story,,,History and aging,,Shipping Task Management
+,Task,,,,Log every action to TaskHistories,Shipping Task Management
+,Task,,,,Party log for time per team,Shipping Task Management
+,Feature,,Notifications,,,Shipping Task Management
+,User Story,,,Notifications,,Shipping Task Management
+,Task,,,,In-app notifications,Shipping Task Management
+,Task,,,,Emails for users with DoesReceiveEmails on,Shipping Task Management
+,Feature,,Testing,,,Shipping Task Management
+,User Story,,,UAT,,Shipping Task Management
+,Task,,,,Write UAT scenarios from the state machine,Shipping Task Management
+,Task,,,,UAT with Shipping and Procurement,Shipping Task Management
+,Task,,,,Fix UAT issues,Shipping Task Management
+,Feature,,Frontend,,,Shipping Task Management
+,User Story,,,Grids and line item page,,Shipping Task Management
+,Task,,,,Grids with flag dots and filters,Shipping Task Management
+,Task,,,,Line item dialog with Flags panel,Shipping Task Management
+,Task,,,,New request form,Shipping Task Management
+,User Story,,,Reports,,Shipping Task Management
+,Task,,,,Overview and KPI pages,Shipping Task Management
+,Task,,,,"Power BI views, daily KPI job and report pages",Shipping Task Management
+,Feature,,Deployment,,,Shipping Task Management
+,User Story,,,Go-live,,Shipping Task Management
+,Task,,,,Move open items from Excel,Shipping Task Management
+,Task,,,,Deploy to Prod,Shipping Task Management
+,Task,,,,User guide and training,Shipping Task Management
